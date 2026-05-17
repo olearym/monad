@@ -55,32 +55,54 @@ out of sync. That pointer-not-rationale move *is* decision 0001.
   `docs/spec/` as living is-now docs; rationale stays in ADRs via a
   fence-sign pointer (an instance of 0001). →
   `docs/decisions/0005-spec-layer-instantiated.md`
+- **0006 — Verified human-quote epigraph.** Every README, CLAUDE.md,
+  and ADR carries one verified human quote; same no-fabrication bar
+  as any claim. →
+  `docs/decisions/0006-verified-human-quote-epigraph.md`
+- **0007 — Epigraph provenance is Spec-layer.** Each epigraph's
+  source and verification is recorded in `docs/spec/epigraphs.md`,
+  never left in quarantine. →
+  `docs/decisions/0007-epigraph-provenance-in-spec-layer.md`
+- **0008 — Start by template, inherit by decision.** Adopt monad by
+  template/copy, never fork; later changes are adopted by a
+  deliberate ADR, never a merge. →
+  `docs/decisions/0008-start-by-template-inheritance-by-decision.md`
 
 Full plain index and the layer table: **`docs/decisions/README.md`**.
 
 ## Start a new project from monad
 
-1. Copy the tree: `docs/decisions/` (keep its `README.md` and
-   0001–0005), `docs/spec/`, `docs/review-pending/`, `CLAUDE.md`,
-   `memory/`, `tools/`. Re-init git.
-2. Keep 0001–0005 as your inherited constitution. Do **not** edit
-   their bodies — they are append-only. If you outgrow one, write a
-   new ADR that supersedes it.
-3. Write your first project decision as
-   `docs/decisions/0006-...md` — *what you are building and why*; add
-   it to the index with a status note.
-4. Write your first spec: `docs/spec/<concern>.md` as the **target
-   is-now** (even before anything is built); fence-sign it to 0006.
-   No rationale, no history — that is `docs/spec/README.md`.
-5. Put project working-practice in `memory/` (the *how*) — never the
-   *why*. Each practice file carries a one-line fence-sign pointer to
-   its ADR.
-6. **Build the loop, per chunk:** build → update the spec to the new
-   is-now (same change) → an ADR for each structural fork → gate
-   (tests **and** `python3 tools/rot_check.py`) → scoped commit.
-   Checks ship *with* the chunk, not after.
-7. Independent chunks fan out to `docs/review-pending/` and graduate
-   only at your consolidated review (decision 0004).
+1. **Use this template** (GitHub → "Use this template") or copy the
+   tree + `git init` — **never fork**. A fork keeps a live upstream
+   that invites governance-by-merge; re-init gives a clean history.
+   (Why: ADR-0008.)
+2. **Record descent.** Your first ADR is an upstream-lineage record
+   citing `monad@<commit>` — ADR-0007 applied to your own project.
+3. Keep `docs/decisions/0001–0008` as your **inherited
+   constitution** — append-only; outgrow one only by a superseding
+   ADR.
+4. **`memory/` is the *how* that runs the loop.** The `practice_*.md`
+   are the operating instructions you follow each session, each
+   fence-signed to its ADR. Read them first — they are not optional
+   notes; without them the ADRs are inert.
+5. **`tools/rot_check.py` is the gate.** It makes the invariants true
+   instead of hoped. Run it before every commit; a deterministic
+   finding *fails* the commit.
+6. Write your first project decision at the next free number
+   (`docs/decisions/0009-...md`) — *what you are building and why*;
+   add it to the index, record its epigraph + provenance
+   (ADR-0006/0007). Write your first spec, `docs/spec/<concern>.md`,
+   as the **target is-now**, fence-signed to that ADR — no rationale,
+   no history (`docs/spec/README.md`).
+7. **The loop, per chunk:** read fresh → propose against the relevant
+   ADR → decide → edit → update the spec to the new is-now (same
+   change) → **gate (tests *and* `python3 tools/rot_check.py`)** →
+   scoped commit. Checks ship *with* the chunk. Independent work fans
+   out to `docs/review-pending/`, graduates only at consolidated
+   review (ADR-0004).
+8. **Adopting a later monad improvement is deliberate:** read its
+   changed ADR, decide, write your own adopting or superseding ADR.
+   Never `git merge` from upstream (ADR-0008).
 
 ## The daily loop
 
@@ -91,11 +113,13 @@ not after. Parallel or delegated work goes to `docs/review-pending/`
 and graduates only at your review. The terse version an agent loads:
 `CLAUDE.md`.
 
-## The consistency check
+## The gate
 
-`python3 tools/rot_check.py` — stdlib only, run from the repo root. It
-reports in three buckets and never prints a bare "clean" (success
-reads `deterministic=OK`):
+`python3 tools/rot_check.py` is the enforcement, not a nicety: it is
+what makes the invariants true instead of hoped, and it runs before
+every commit. Stdlib only, from the repo root. It reports in three
+buckets and never prints a bare "clean" (success reads
+`deterministic=OK`):
 
 - **DETERMINISTIC** — machine-decidable; a finding here fails the gate
   (non-zero exit).

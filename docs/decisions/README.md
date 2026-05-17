@@ -64,3 +64,4 @@ violate it passes hard.
 - [0005](0005-spec-layer-instantiated.md) — The Spec layer is instantiated: current-state docs in `docs/spec/`, rationale by fence-sign pointer (instance of 0001) — *Accepted*
 - [0006](0006-verified-human-quote-epigraph.md) — Every README, CLAUDE.md, and ADR carries one verified human-quote epigraph (instance of 0001; rests on 0003) — *Accepted*
 - [0007](0007-epigraph-provenance-in-spec-layer.md) — Epigraph provenance is recorded as Spec-layer current-state (`docs/spec/epigraphs.md`), not left in quarantine (extends 0006; instance of 0005) — *Accepted*
+- [0008](0008-start-by-template-inheritance-by-decision.md) — Start from monad by template/copy, never fork; governance inherited by deliberate ADR, never by merge (instance of 0001; rests on 0004; pairs with 0007) — *Accepted*
