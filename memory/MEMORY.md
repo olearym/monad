@@ -1,0 +1,10 @@
+# Memory — operational practice
+
+The *how*: how the work is done, session to session. Each entry's
+*why* — and what was rejected — is frozen in its fence-signed ADR;
+this layer never restates it.
+
+- [practice_doc_layers.md](practice_doc_layers.md) — where each fact goes, and how to write/supersede an ADR + fence-sign pointer without contaminating the spec
+- [practice_delegated_framing.md](practice_delegated_framing.md) — how to mark and split relayed/sub-agent output as a draft at every relay boundary
+- [practice_verified_work.md](practice_verified_work.md) — gate completion claims on real machine-checkable signals; relay caveats verbatim; write "unknown" plainly
+- [practice_fan_out_review.md](practice_fan_out_review.md) — pre-assign file ownership before fan-out, write drafts to quarantine, graduate nothing without item-by-item review
