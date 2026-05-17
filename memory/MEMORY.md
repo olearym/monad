@@ -13,3 +13,4 @@ this layer never restates it.
 - [practice_verified_work.md](practice_verified_work.md) — gate completion claims on real machine-checkable signals; relay caveats verbatim; write "unknown" plainly
 - [practice_fan_out_review.md](practice_fan_out_review.md) — pre-assign file ownership before fan-out, write drafts to quarantine, graduate nothing without item-by-item review
 - [practice_epigraph.md](practice_epigraph.md) — place & verify the one human-quote epigraph per artifact; same no-fabrication bar; apparatus supplies, principal recognizes
+- [practice_uncaptured_human.md](practice_uncaptured_human.md) — the stance: when sound apparatus is closing over a human's unstateable wrongness-signal, stop and surface; only the principal closes it; never a checklist
