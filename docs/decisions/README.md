@@ -55,3 +55,4 @@ violate it passes hard.
 - [0002](0002-delegated-framing-is-drafter-contribution.md) — Delegated/relayed framing is the drafter's contribution; joint review before acceptance ("bridging-ghost-writing") — *Accepted*
 - [0003](0003-verified-work-discipline.md) — Verified-work discipline: gate on machine-checkable outcomes; never assert unverified work — *Accepted*
 - [0004](0004-fan-out-quarantine-review.md) — Independent work fans out to parallel drafts in quarantine; nothing graduates without a consolidated review — *Accepted*
+- [0005](0005-spec-layer-instantiated.md) — The Spec layer is instantiated: current-state docs in `docs/spec/`, rationale by fence-sign pointer (instance of 0001) — *Accepted*
