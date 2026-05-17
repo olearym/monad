@@ -1,5 +1,10 @@
 # 0002 — Delegated/relayed framing is the drafter's contribution; joint review before acceptance
 
+> "A beginning is the time for taking the most delicate care that
+> the balances are correct."
+> — *from "Manual of Muad'Dib" by the Princess Irulan* (Frank
+> Herbert, *Dune*, 1965)
+
 Status: **Accepted** — instance of ADR-0001; pairs with ADR-0004 (fan-out) and rests on ADR-0003 (verified-work).
 
 When work is delegated — to a sub-agent, a tool, or any relay — what

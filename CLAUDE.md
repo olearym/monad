@@ -1,5 +1,10 @@
 # CLAUDE.md — boot-loader
 
+> "A map is not the territory it represents, but, if correct, it has
+> a similar structure to the territory, which accounts for its
+> usefulness."
+> — Alfred Korzybski, *Science and Sanity* (1933), p. 58
+
 This project is governed by a layered documentation & decision model. A
 cold session loads that model **by reference** from the pointers below
 and does not restate any rationale. This file is a map, not a manual:

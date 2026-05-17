@@ -1,5 +1,11 @@
 # Architecture Decision Records
 
+> "A new person coming on to a project may be perplexed, baffled,
+> delighted, or infuriated by some past decision. […] the development
+> team becomes afraid to change anything and the project collapses
+> under its own weight."
+> — Michael Nygard, "Documenting Architecture Decisions" (2011)
+
 Structure decisions and *why* — the rationale and the rejected
 alternatives — for choices a future contributor (human or model
 reading cold) would otherwise be tempted to "fix" without knowing
@@ -56,3 +62,5 @@ violate it passes hard.
 - [0003](0003-verified-work-discipline.md) — Verified-work discipline: gate on machine-checkable outcomes; never assert unverified work — *Accepted*
 - [0004](0004-fan-out-quarantine-review.md) — Independent work fans out to parallel drafts in quarantine; nothing graduates without a consolidated review — *Accepted*
 - [0005](0005-spec-layer-instantiated.md) — The Spec layer is instantiated: current-state docs in `docs/spec/`, rationale by fence-sign pointer (instance of 0001) — *Accepted*
+- [0006](0006-verified-human-quote-epigraph.md) — Every README, CLAUDE.md, and ADR carries one verified human-quote epigraph (instance of 0001; rests on 0003) — *Accepted*
+- [0007](0007-epigraph-provenance-in-spec-layer.md) — Epigraph provenance is recorded as Spec-layer current-state (`docs/spec/epigraphs.md`), not left in quarantine (extends 0006; instance of 0005) — *Accepted*

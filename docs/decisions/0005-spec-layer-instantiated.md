@@ -1,5 +1,8 @@
 # 0005 — The Spec layer is instantiated: current-state docs in `docs/spec/`, rationale by fence-sign pointer
 
+> "A lie which is half a truth is ever the blackest of lies."
+> — Alfred, Lord Tennyson, "The Grandmother" (1864), st. VIII
+
 Status: **Accepted** — instance of ADR-0001 (it instantiates the Spec layer ADR-0001 names but did not scaffold); rests on ADR-0003 and ADR-0004.
 
 ADR-0001 defines the Spec layer — "what the design **is** now, current

@@ -1,5 +1,10 @@
 # monad
 
+> "Every piece of knowledge must have a single, unambiguous,
+> authoritative representation within a system."
+> — Andrew Hunt & David Thomas, *The Pragmatic Programmer* (1999),
+> p. 328
+
 A small, domain-agnostic **project-governance template**. Copy it to
 start a project that keeps its decisions, docs, and delegated work
 honest as it grows.

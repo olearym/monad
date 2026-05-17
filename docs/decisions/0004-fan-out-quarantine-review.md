@@ -1,5 +1,10 @@
 # 0004 — Independent work fans out to parallel drafts in quarantine; nothing graduates without a consolidated review
 
+> "Looked at from one side, the wall enclosed a barren sixty-acre
+> field… Looked at from the other side, the wall enclosed Anarres:
+> the whole planet … in quarantine."
+> — Ursula K. Le Guin, *The Dispossessed* (1974), ch. 1
+
 Status: **Accepted** — instance of ADR-0001; enforced at the review by ADR-0002 (delegated framing is drafter contribution) and ADR-0003 (verified-work).
 
 Independent workstreams may be dispatched to parallel agents to compress

@@ -1,5 +1,9 @@
 # 0003 — Verified-work discipline: gate on machine-checkable outcomes; never assert unverified work
 
+> "The first principle is that you must not fool yourself—and you
+> are the easiest person to fool."
+> — Richard Feynman, "Cargo Cult Science," Caltech (1974)
+
 Status: **Accepted** — instance of ADR-0001; the integrity floor ADR-0002 and ADR-0004 stand on.
 
 A completion or verification claim gates **only** on machine-checkable

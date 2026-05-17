@@ -1,5 +1,9 @@
 # docs/spec — the Spec layer
 
+> "Now, here, you see, it takes all the running you can do, to keep
+> in the *same* place."
+> — Lewis Carroll, *Through the Looking-Glass* (1871), ch. II
+
 The living description of what the system **is** now. This directory
 is the instantiated Spec layer; the frozen *why* it works this way is
 [ADR-0005](../decisions/0005-spec-layer-instantiated.md) (which
