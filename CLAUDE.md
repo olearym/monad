@@ -35,7 +35,7 @@ not copy it here.
   human's unstateable wrongness-signal, stop and surface; only the
   principal closes it. Memory practice, not criteria
   (→ `memory/practice_uncaptured_human.md`, ADR-0011).
-- Full ADR index (0001–0012) and the layer table:
+- Full ADR index (0001–0013) and the layer table:
   `docs/decisions/README.md`.
 
 ## Tooling

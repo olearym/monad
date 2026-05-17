@@ -69,3 +69,4 @@ violate it passes hard.
 - [0010](0010-for-the-human-register.md) — A fenced human-addressed register (`docs/for-the-human/`): inherited teaching, byte-verbatim, framed not mutated, never citable as ground (instance of 0001; ADR-0006 universal; begins discharging the 0009 residual) — *Accepted*
 - [0011](0011-uncaptured-human-as-practice.md) — The uncaptured-human stance is Memory practice, not criteria; the incident stays in the parent (instance of 0001; completes the 0009 residual; sibling to 0010) — *Accepted*
 - [0012](0012-readme-second-why-epigraph.md) — The README carries a second, "why", epigraph; ADR-0006's "exactly one" is amended for the README only (instance of 0001; amends 0006) — *Accepted*
+- [0013](0013-adopt-mit-license.md) — Adopt the MIT License for the repository; the `LICENSE` file is the governed artifact kept byte-exact, its fence-sign pointer carried in the README, not inline (instance of 0001; interacts with 0008) — *Accepted*
