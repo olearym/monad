@@ -23,6 +23,14 @@ the reasons here. The reasoning lives in the ADRs so the two cannot
 drift apart — and keeping it there is itself decision 0001. When you
 want the *why*, open the ADR.
 
+Most of monad is that core: it keeps what a project knows in four
+separate places, with habits that keep each honest. Two things sit
+*outside* that core, on purpose. `docs/for-the-human/` holds writing
+meant for people to learn from — kept word-for-word, and never quoted
+as proof a decision is right (ADR-0010). And a few things aren't rules
+at all but a way of working, kept in `memory/` (ADR-0011). Like the
+rest of this file, that only points; the reasons are in those ADRs.
+
 ## Start here
 
 1. Use this template or copy the tree + `git init` — never fork

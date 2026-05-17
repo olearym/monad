@@ -26,6 +26,18 @@ not copy it here.
 - **ADR-0004** — independent work fans out to quarantined parallel drafts; nothing graduates without consolidated review → `docs/decisions/0004-fan-out-quarantine-review.md`
 - **Practice / how** — writing and superseding ADRs → `docs/decisions/README.md`
 
+## Beyond the four layers
+
+- `docs/for-the-human/` — inherited teaching, addressed to your human
+  collaborators, not the apparatus. Read for formation; **never cite
+  it as ground** for a decision (→ ADR-0010).
+- The uncaptured-human stance — when sound apparatus is closing over a
+  human's unstateable wrongness-signal, stop and surface; only the
+  principal closes it. Memory practice, not criteria
+  (→ `memory/practice_uncaptured_human.md`, ADR-0011).
+- Full ADR index (0001–0012) and the layer table:
+  `docs/decisions/README.md`.
+
 ## Tooling
 
 - `tools/rot_check.py` — doc/data consistency check (part of the change gate).
