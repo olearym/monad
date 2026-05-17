@@ -195,6 +195,78 @@ def main():
                         "review-pending draft lacks 'DRAFT -- NOT "
                         "ACCEPTED' header: " + rel(fpath))
 
+    # Check (6): the root README "The decisions" list <-> ADR-set
+    # bijection. The human-facing pointer index must track the ADR set;
+    # a new ADR landing without its README bullet is silent rot until
+    # it is checked here (it slipped twice before this check existed).
+    ROOT_README = os.path.join(REPO_ROOT, "README.md")
+    if os.path.isfile(ROOT_README):
+        readme_text = read_text(ROOT_README)
+        found_sec = False
+        in_sec = False
+        sec_lines = []
+        for line in readme_text.splitlines():
+            st = line.strip().lower()
+            if st.startswith("## the decisions"):
+                found_sec = True
+                in_sec = True
+                continue
+            if in_sec and line.startswith("## "):
+                in_sec = False
+                continue
+            if in_sec:
+                sec_lines.append(line)
+        if not found_sec:
+            deterministic.append(
+                "root README has no '## The decisions' section "
+                "(the decisions index a human reads)")
+        else:
+            sec_text = "\n".join(sec_lines)
+            readme_nums = set(
+                int(n) for n in re.findall(
+                    r"docs/decisions/0*(\d+)-", sec_text))
+            adr_num_set = set(adr_numbers.keys())
+            for n in sorted(adr_num_set - readme_nums):
+                deterministic.append(
+                    "ADR %04d not listed in root README "
+                    "'The decisions'" % n)
+            for n in sorted(readme_nums - adr_num_set):
+                deterministic.append(
+                    "root README 'The decisions' lists %04d with no "
+                    "ADR file" % n)
+        # Check (7, human): the inherited-constitution range is prose
+        # -- surface, never auto-decide.
+        rng = re.search(r"0001\s*[–\-]\s*0*(\d+)", readme_text)
+        if rng and adr_numbers:
+            hi = int(rng.group(1))
+            mx = max(adr_numbers.keys())
+            if hi != mx:
+                human.append(
+                    "root README inherited-range reads 0001-%04d but "
+                    "current max ADR is %04d -- reconcile the wording "
+                    "(prose; not machine-decided)" % (hi, mx))
+    else:
+        deterministic.append("missing root README: " + rel(ROOT_README))
+
+    # Check (8): ledger <-> ADR coverage. Every ADR has a row in the
+    # provenance ledger (ADR-0006: every ADR carries a verified
+    # epigraph; ADR-0007: its provenance is recorded there). Only the
+    # row identifier is counted, not ADR mentions inside flag prose.
+    LEDGER = os.path.join(REPO_ROOT, "docs", "spec", "epigraphs.md")
+    if os.path.isfile(LEDGER):
+        ledger_adr = set()
+        for line in read_text(LEDGER).splitlines():
+            mm = re.match(r"\|\s*ADR-0*(\d+)\s*\|", line)
+            if mm:
+                ledger_adr.add(int(mm.group(1)))
+        for n in sorted(set(adr_numbers.keys()) - ledger_adr):
+            deterministic.append(
+                "ADR %04d has no row in docs/spec/epigraphs.md "
+                "(ADR-0006/0007 provenance ledger)" % n)
+    else:
+        deterministic.append(
+            "missing provenance ledger: " + rel(LEDGER))
+
     # Report.
     def emit(title, items):
         print(title + " (" + str(len(items)) + ")")

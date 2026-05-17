@@ -23,7 +23,7 @@ want the *why*, open the ADR.
    (ADR-0008).
 2. Write a first ADR recording descent from `monad@<commit>`
    (ADR-0007).
-3. Keep ADRs 0001–0009 (all of monad's current ADRs) as your
+3. Keep ADRs 0001–0011 (all of monad's current ADRs) as your
    inherited constitution; outgrow one only by a superseding ADR.
 4. Read `memory/practice_*.md` first — they run the loop and are not
    optional.
@@ -66,6 +66,13 @@ move is ADR-0001 itself).
   un-generalised disciplines are a recorded residual, not a silent
   omission. →
   `docs/decisions/0009-generalisation-subset-recorded-residual.md`
+- **0010** — A human-addressed register, `docs/for-the-human/`:
+  inherited teaching, byte-verbatim, framed not mutated, never cited
+  as ground. →
+  `docs/decisions/0010-for-the-human-register.md`
+- **0011** — The uncaptured-human stance is Memory practice, not
+  criteria; the originating incident stays in the parent. →
+  `docs/decisions/0011-uncaptured-human-as-practice.md`
 
 Full index and layer table: `docs/decisions/README.md`. The terse map
 an agent loads: `CLAUDE.md`.

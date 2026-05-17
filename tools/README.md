@@ -1,9 +1,12 @@
 # tools
 
 `rot_check.py` — a domain-agnostic doc/data consistency check. It runs
-deterministic checks over the repo it sits in (ADR ↔ index agreement,
-zero-padded unique numbering, Status lines, quarantine draft headers,
-numbering gaps).
+deterministic checks over the repo it sits in: ADR ↔ decisions-index
+agreement, zero-padded unique numbering, Status lines, quarantine
+draft headers, root-README "The decisions" ↔ ADR-set bijection, and
+ledger (`docs/spec/epigraphs.md`) ↔ ADR coverage. Numbering gaps and
+the prose inherited-constitution range line are surfaced as
+human-judgement, not auto-decided.
 
 Run from the repo root: `python3 tools/rot_check.py` (stdlib only, no
 arguments). It is **on-demand** — a gate companion invoked per the
