@@ -5,6 +5,12 @@
 > — Andrew Hunt & David Thomas, *The Pragmatic Programmer* (1999),
 > p. 328
 
+> "Instead of imagining that our main task is to instruct a
+> *computer* what to do, let us concentrate rather on explaining to
+> *human beings* what we want a computer to do."
+> — Donald E. Knuth, "Literate Programming," *The Computer Journal*
+> 27(2):97 (1984)
+
 monad is a small template you copy to start a new project — any kind
 of project, not just software. It is not a tool you run or a library
 you install; it is a set of decisions, already made and frozen, about
@@ -23,7 +29,7 @@ want the *why*, open the ADR.
    (ADR-0008).
 2. Write a first ADR recording descent from `monad@<commit>`
    (ADR-0007).
-3. Keep ADRs 0001–0011 (all of monad's current ADRs) as your
+3. Keep ADRs 0001–0012 (all of monad's current ADRs) as your
    inherited constitution; outgrow one only by a superseding ADR.
 4. Read `memory/practice_*.md` first — they run the loop and are not
    optional.
@@ -73,6 +79,9 @@ move is ADR-0001 itself).
 - **0011** — The uncaptured-human stance is Memory practice, not
   criteria; the originating incident stays in the parent. →
   `docs/decisions/0011-uncaptured-human-as-practice.md`
+- **0012** — The README carries a second, "why", epigraph; ADR-0006's
+  "exactly one" is amended for the README only. →
+  `docs/decisions/0012-readme-second-why-epigraph.md`
 
 Full index and layer table: `docs/decisions/README.md`. The terse map
 an agent loads: `CLAUDE.md`.
